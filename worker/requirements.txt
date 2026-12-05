@@ -1,0 +1,4 @@
+cloudinary==1.47.0
+pypdf[crypto]==7.2.0
+python-pptx==1.0.2
+requests==2.34.2
